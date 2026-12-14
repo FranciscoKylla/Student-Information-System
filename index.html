@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information and Enrollment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Information System</h1>
+        <p class="subtitle">Student Information and Enrollment Management</p>
+
+        <h2>Student Information Form</h2>
+
+        <form id="studentForm">
+
+            <label>Student ID</label>
+            <input type="text" id="studentId" placeholder="Enter Student ID" required>
+
+            <label>Full Name</label>
+            <input type="text" id="fullName" placeholder="Enter Full Name" required>
+
+            <label>Course</label>
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option>BS Information Technology</option>
+                <option>BS Computer Science</option>
+                <option>BS Information Systems</option>
+                <option>BS Computer Engineering</option>
+            </select>
+
+            <label>Year Level</label>
+            <select id="yearLevel" required>
+                <option value="">Select Year Level</option>
+                <option>First Year</option>
+                <option>Second Year</option>
+                <option>Third Year</option>
+                <option>Fourth Year</option>
+            </select>
+
+            <h2>Enrollment Information</h2>
+
+            <label>Subject Name</label>
+            <input type="text" id="subjectName" placeholder="Enter Subject Name" required>
+
+            <label>Enrollment Status</label>
+            <select id="enrollmentStatus" required>
+                <option value="">Select Status</option>
+                <option>Enrolled</option>
+                <option>Pending</option>
+            </select>
+
+            <button type="submit">Submit Information</button>
+            <button type="reset" class="reset">Clear Form</button>
+
+        </form>
+
+        <h2>Student Record</h2>
+
+        <div id="output">
+            <p>No student information submitted yet.</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
